@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Selenium
+*.log
+geckodriver.log
+chromedriver.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test files
+test_*.py
+*_test.py
+quick_test.py
+test_raw.py
+
+# Temporary data files (optional - uncomment if you don't want to commit data)
+# *.json
+# *.csv
+# data/
+# dataset/
+progress_*.json
+recrawled_*.json
+
+# Large datasets (keep structure but not data)
+# Uncomment these if datasets are very large
+# data/**/*.json
+# data/**/*.csv
+# dataset/**/*.json
+# dataset/**/*.csv

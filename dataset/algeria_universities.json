@@ -1,0 +1,322 @@
+[
+  {
+    "wilaya_code": "01",
+    "wilaya_name": "Adrar",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "01010001",
+        "name": "جامعة أحمد دراية – أدرار"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "02",
+    "wilaya_name": "Chlef",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "02010001",
+        "name": "جامعة حسيبة بن بوعلي – الشلف"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "03",
+    "wilaya_name": "Laghouat",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "03010001",
+        "name": "جامعة عمار ثليجي – الأغواط"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "04",
+    "wilaya_name": "Oum El Bouaghi",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "04010001",
+        "name": "جامعة العربي بن مهيدي – أم البواقي"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "05",
+    "wilaya_name": "Batna",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "05010001",
+        "name": "جامعة باتنة 1 الحاج لخضر"
+      },
+      {
+        "code": "05010002",
+        "name": "جامعة باتنة 2 مصطفى بن بولعيد"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "06",
+    "wilaya_name": "Bejaia",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "06010001",
+        "name": "جامعة عبد الرحمن ميرة – بجاية"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "07",
+    "wilaya_name": "Biskra",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "07010001",
+        "name": "جامعة محمد خيضر – بسكرة"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "08",
+    "wilaya_name": "Bechar",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "08010001",
+        "name": "جامعة طاهري محمد – بشار"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "09",
+    "wilaya_name": "Blida",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "09010001",
+        "name": "جامعة سعد دحلب – البليدة 1"
+      },
+      {
+        "code": "09010002",
+        "name": "جامعة البليدة 2 لونيسي علي"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "10",
+    "wilaya_name": "Bouira",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "10010001",
+        "name": "جامعة أكلي محند أولحاج – البويرة"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "11",
+    "wilaya_name": "Tamanrasset",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "11010001",
+        "name": "جامعة طاهري محمد – تمنراست (فرع)"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "12",
+    "wilaya_name": "Tebessa",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "12010001",
+        "name": "جامعة العربي التبسي – تبسة"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "13",
+    "wilaya_name": "Tlemcen",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "13010001",
+        "name": "جامعة أبي بكر بلقايد – تلمسان"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "14",
+    "wilaya_name": "Tiaret",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "14010001",
+        "name": "جامعة ابن خلدون – تيارت"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "15",
+    "wilaya_name": "Tizi Ouzou",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "15010001",
+        "name": "جامعة مولود معمري – تيزي وزو"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "16",
+    "wilaya_name": "Alger",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "16010001",
+        "name": "جامعة الجزائر 1 بن يوسف بن خدة"
+      },
+      {
+        "code": "16010002",
+        "name": "جامعة الجزائر 2 بوزريعة"
+      },
+      {
+        "code": "16010003",
+        "name": "جامعة الجزائر 3 دالي إبراهيم"
+      },
+      {
+        "code": "16010004",
+        "name": "المدرسة العليا للإعلام الآلي"
+      },
+      {
+        "code": "16010005",
+        "name": "المدرسة الوطنية المتعددة التقنيات"
+      },
+      {
+        "code": "16010006",
+        "name": "المدرسة العليا للإدارة"
+      },
+      {
+        "code": "16010007",
+        "name": "المدرسة العليا للأساتذة (القبة)"
+      },
+      {
+        "code": "16010008",
+        "name": "المدرسة الوطنية العليا للإحصاء والاقتصاد التطبيقي"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "17",
+    "wilaya_name": "Djelfa",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "17010001",
+        "name": "جامعة زيان عاشور – الجلفة"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "18",
+    "wilaya_name": "Jijel",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "18010001",
+        "name": "جامعة محمد الصديق بن يحيى – جيجل"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "19",
+    "wilaya_name": "Setif",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "19010001",
+        "name": "جامعة فرحات عباس – سطيف 1"
+      },
+      {
+        "code": "19010002",
+        "name": "جامعة محمد لمين دباغين – سطيف 2"
+      }
+    ]
+  },
+  {
+    "wilaya_code": "20",
+    "wilaya_name": "Saida",
+    "universities": [
+      {
+        "code": null,
+        "name": "--اختر--"
+      },
+      {
+        "code": "20010001",
+        "name": "جامعة طاهري محمد – سعيدة"
+      }
+    ]
+  }
+]
